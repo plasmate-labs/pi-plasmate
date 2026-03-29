@@ -1,0 +1,21 @@
+{
+  "name": "pi-plasmate",
+  "version": "0.1.0",
+  "description": "Pi coding agent extension for browsing the web via Plasmate SOM",
+  "license": "Apache-2.0",
+  "author": "Plasmate Labs",
+  "homepage": "https://github.com/plasmate-labs/pi-plasmate",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/plasmate-labs/pi-plasmate"
+  },
+  "keywords": ["pi", "coding-agent", "plasmate", "som", "web-browsing", "ai-agents"],
+  "pi": {
+    "extensions": ["./src/index.ts"],
+    "skills": ["./SKILL.md"]
+  },
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": ">=0.1.0",
+    "@sinclair/typebox": ">=0.34.0"
+  }
+}
